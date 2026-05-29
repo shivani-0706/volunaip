@@ -1,0 +1,20 @@
+FIELD REPORT - DISASTER RESPONSE UNIT
+DATE: 2026-05-09
+
+SITUATION 1:
+Location: Banjara Hills, Hyderabad
+Status: Landslide triggered by heavy rains. 
+Details: Two houses partially buried. Local residents are trying to dig out. Need heavy machinery and first responders immediately.
+Urgency: 10
+
+SITUATION 2:
+Location: Charminar Area
+Status: Electrical short circuit in old market.
+Details: Small fire started. Crowded area makes it difficult for fire trucks to enter. Need portable extinguishers and crowd control.
+Urgency: 7
+
+SITUATION 3:
+Location: Uppal Stadium Road
+Status: Severe waterlogging.
+Details: Commuters stranded on top of buses. Need inflatable boats for evacuation.
+Urgency: 8
